@@ -5,7 +5,7 @@
 
 import { MobilityExercise, ServiceItem, FreeResource, Testimonial, BookingSlot } from './types';
 
-import trainerPortrait from './assets/images/su_salida.jpeg';
+import trainerPortrait from './assets/images/su.jpg';
 import philosophyTraining from './assets/images/su_pesasrodillas.jpeg';
 import hipMobility from './assets/images/hip_mobility_thumb_1783507595637.jpg';
 import shoulderHealth from './assets/images/shoulder_health_thumb_1783507609122.jpg';
